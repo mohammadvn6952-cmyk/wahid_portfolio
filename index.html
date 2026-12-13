@@ -1,0 +1,269 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mohamed Wahed — Software Engineering Student and aspiring developer.">
+  <title>Mohamed Wahed | Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="logo" href="#home">MW<span>.</span></a>
+
+      <button class="menu-toggle" id="menuToggle"
+        aria-label="Open navigation" aria-expanded="false"
+        aria-controls="navLinks">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a class="nav-link active" href="#home">Home</a>
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#skills">Skills</a>
+        <a class="nav-link" href="#projects">Projects</a>
+        <a class="nav-link nav-contact" href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="container hero-layout">
+        <div class="hero-content">
+          <div class="availability">
+            <span class="status-dot"></span>
+            Software Engineering Student
+          </div>
+
+          <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
+
+          <h1>
+            Hello, I'm<br>
+            <span>Mohamed Wahed.</span>
+          </h1>
+
+          <p class="hero-description">
+            I'm a software engineering student interested in web development,
+            technology, and building useful digital experiences.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="button button-primary">
+              Explore my work <span aria-hidden="true">↗</span>
+            </a>
+            <a href="#contact" class="button button-secondary">
+              Get in touch
+            </a>
+          </div>
+
+          <div class="hero-note">
+            <span class="note-line"></span>
+            Learning, building, and improving every day.
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <div class="card-top">
+            <span class="card-label">PROFILE</span>
+            <span class="card-symbol">✳</span>
+          </div>
+
+          <div class="monogram">MW</div>
+
+          <div class="profile-divider"></div>
+
+          <p class="profile-name">Mohamed Wahed</p>
+          <p class="profile-role">Software Engineering Student</p>
+
+          <div class="profile-tags">
+            <span>Technology</span>
+            <span>Web Development</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-decoration decoration-one"></div>
+      <div class="hero-decoration decoration-two"></div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">A LITTLE ABOUT ME</p>
+          <h2>Getting to know <span>me.</span></h2>
+          <p class="section-intro">
+            A student with a growing interest in software and the digital world.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-main panel">
+            <span class="panel-number">01 / ABOUT</span>
+            <h3>Curiosity turns into creation.</h3>
+            <p>
+              I'm studying Software Engineering and developing my skills
+              through learning and practical projects. I enjoy understanding
+              how technology works and turning ideas into simple, useful
+              experiences.
+            </p>
+            <p>
+              My current focus is building a strong foundation in web
+              development and improving step by step.
+            </p>
+          </div>
+
+          <div class="about-side">
+            <div class="info-card panel">
+              <span class="info-icon">⌘</span>
+              <div>
+                <h3>My field</h3>
+                <p>Software Engineering</p>
+              </div>
+            </div>
+
+            <div class="info-card panel">
+              <span class="info-icon">⌖</span>
+              <div>
+                <h3>My focus</h3>
+                <p>Learning and building</p>
+              </div>
+            </div>
+
+            <div class="info-card panel">
+              <span class="info-icon">↗</span>
+              <div>
+                <h3>My mindset</h3>
+                <p>Continuous improvement</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">WHAT I'M LEARNING</p>
+          <h2>My current <span>toolkit.</span></h2>
+          <p class="section-intro">
+            The technologies I'm exploring as I build my development skills.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card panel">
+            <div class="skill-icon html-icon">5</div>
+            <h3>HTML</h3>
+            <p>Building the structure and content of web pages.</p>
+            <span class="skill-status">Learning</span>
+          </article>
+
+          <article class="skill-card panel">
+            <div class="skill-icon css-icon">✳</div>
+            <h3>CSS</h3>
+            <p>Styling layouts, spacing, colors, and responsive pages.</p>
+            <span class="skill-status">Learning</span>
+          </article>
+
+          <article class="skill-card panel">
+            <div class="skill-icon js-icon">JS</div>
+            <h3>JavaScript</h3>
+            <p>Exploring interactive behavior and programming basics.</p>
+            <span class="skill-status">In progress</span>
+          </article>
+
+          <article class="skill-card panel">
+            <div class="skill-icon tools-icon">⌘</div>
+            <h3>VS Code</h3>
+            <p>Writing, organizing, and editing project code.</p>
+            <span class="skill-status">Using</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">SELECTED WORK</p>
+          <h2>Projects I'm <span>building.</span></h2>
+          <p class="section-intro">
+            A place to showcase practical work as my experience grows.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card panel">
+            <div class="project-visual project-visual-one">
+              <span class="project-code">&lt; / &gt;</span>
+              <span class="project-index">PROJECT 01</span>
+            </div>
+            <div class="project-content">
+              <p class="project-category">HTML · CSS · JavaScript</p>
+              <h3>Personal Portfolio</h3>
+              <p>
+                A personal website introducing me, my learning journey,
+                and selected projects.
+              </p>
+              <span class="project-link">Current project <span>↗</span></span>
+            </div>
+          </article>
+
+          <article class="project-card panel">
+            <div class="project-visual project-visual-two">
+              <span class="project-code">01—02</span>
+              <span class="project-index">PROJECT 02</span>
+            </div>
+            <div class="project-content">
+              <p class="project-category">PRACTICE PROJECT</p>
+              <h3>More coming soon</h3>
+              <p>
+                I'm working towards creating more practical projects
+                and adding them here.
+              </p>
+              <span class="project-link">In progress <span>↗</span></span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-panel panel">
+          <p class="eyebrow">LET'S CONNECT</p>
+          <h2>Have an idea?<br><span>Let's talk.</span></h2>
+          <p>
+            I'm always interested in learning, exchanging ideas,
+            and connecting with people in technology.
+          </p>
+          <a class="button button-primary" href="mailto:mohammadvn6952@gmail.com">
+            Send me an email <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <a class="logo" href="#home">MW<span>.</span></a>
+      <p>Designed and built by Mohamed Wahed.</p>
+      <p>© <span id="currentYear"></span> All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
